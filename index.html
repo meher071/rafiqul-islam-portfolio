@@ -9,6 +9,8 @@
   <meta property="og:description" content="Thin Film Process Engineer at Intel Foundry · Ph.D. UVA · 17 peer-reviewed publications incl. Nature Communications &amp; Advanced Functional Materials." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://meher071.github.io/rafiqul-islam-portfolio/" />
+  <meta property="og:image" content="https://meher071.github.io/rafiqul-islam-portfolio/assets/profile.jpg" />
+  <meta name="twitter:image" content="https://meher071.github.io/rafiqul-islam-portfolio/assets/profile.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Md. Rafiqul Islam, Ph.D. — Semiconductor Engineering Portfolio" />
   <meta name="twitter:description" content="Thin Film Process Development, Metrology &amp; Thermal Transport · Intel Foundry Technology Development." />
@@ -264,6 +266,31 @@
       background: color-mix(in srgb, var(--chip-color, var(--chart-1)) 14%, var(--card));
       color: var(--chip-color, var(--chart-1));
     }
+    .avatar-ring {
+      padding: 3px;
+      background: linear-gradient(135deg, var(--chart-1), var(--chart-2), var(--chart-3));
+      border-radius: 9999px;
+      display: inline-flex;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px -8px color-mix(in srgb, var(--chart-1) 45%, transparent);
+    }
+    .avatar-img {
+      width: 96px;
+      height: 96px;
+      border-radius: 9999px;
+      object-fit: cover;
+      object-position: center 20%;
+      background: #ffffff;
+      border: 2px solid var(--card);
+      display: block;
+    }
+    @media (min-width: 640px) {
+      .avatar-img {
+        width: 112px;
+        height: 112px;
+      }
+    }
+    .self-start { align-self: flex-start; }
     .logo-mark {
       background: linear-gradient(135deg, var(--chart-1), var(--chart-2) 60%, var(--chart-3));
       color: #ffffff;
@@ -387,13 +414,18 @@
             <span class="text-[var(--foreground)]">Hillsboro, OR</span>
           </div>
 
-          <div class="space-y-2.5">
-            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[var(--foreground)] leading-[1.08]">
-              Md. Rafiqul Islam, Ph.D.
-            </h1>
-            <p id="hero-headline" class="text-base sm:text-lg font-semibold" style="color: var(--chart-1)">
-              Thin Film Process Engineer &amp; Thermal Materials Scientist
-            </p>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-5">
+            <div class="avatar-ring self-start">
+              <img src="assets/profile.jpg" alt="Portrait of Md. Rafiqul Islam, Ph.D." class="avatar-img" width="112" height="112" />
+            </div>
+            <div class="space-y-1.5 min-w-0">
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[var(--foreground)] leading-[1.08]">
+                Md. Rafiqul Islam, Ph.D.
+              </h1>
+              <p id="hero-headline" class="text-base sm:text-lg font-semibold" style="color: var(--chart-1)">
+                Thin Film Process Engineer &amp; Thermal Materials Scientist
+              </p>
+            </div>
           </div>
 
           <p id="hero-summary" class="text-sm sm:text-base text-[var(--muted-foreground)] max-w-2xl leading-relaxed">
